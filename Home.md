@@ -14,3 +14,6 @@ $$e=mc^2$$
 
 - Settings > uncheck "Restrict editing to collaborators only"
 
+- when logged in as another user, I can edit through the web
+
+
