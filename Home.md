@@ -9,3 +9,8 @@ $$e=mc^2$$
 <img width=128 src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg">
 
 [[einstein]]
+
+----
+
+- Settings > uncheck "Restrict editing to collaborators only"
+
