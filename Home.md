@@ -18,7 +18,7 @@ $e=mc^2$
 
 - when logged in as another user, I can edit through the web
 
-<iframe src="https://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html" width=500></iframe>
+<iframe width="500" height="500" src="https://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html" width=500> </iframe>
 
 <table style="width:100%">
   <tr>
